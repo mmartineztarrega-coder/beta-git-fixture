@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beta-git-fixture.pages.dev/sitemap.xml
