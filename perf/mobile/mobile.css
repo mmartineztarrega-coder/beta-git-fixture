@@ -1,0 +1,22 @@
+.perf-wide {
+  width: 1200px;
+  height: 40px;
+  background: #cde;
+}
+
+.perf-tap {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin: 0 4px;
+  background: #468;
+  color: #fff;
+  font-size: 10px;
+  line-height: 16px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.perf-small {
+  font-size: 10px;
+}

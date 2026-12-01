@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mobile fixture</title>
+<meta name="description" content="A page with no viewport meta, a wide element, small tap targets and small text.">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+<nav data-beta-nav>
+<a href="/perf/">Performance hub</a>
+<a href="/perf/js-rendering/">JS rendering</a>
+<a href="/perf/mobile/">Mobile</a>
+<a href="/perf/vitals/">Vitals</a>
+</nav>
+<main>
+<h1>Mobile fixture</h1>
+<div class="perf-wide">This element is 1200px wide.</div>
+<p>
+<a class="perf-tap" href="/perf/">a</a>
+<a class="perf-tap" href="/perf/js-rendering/">b</a>
+<a class="perf-tap" href="/perf/vitals/">c</a>
+</p>
+<p class="perf-small">This text is 10px high. It is small on purpose: most of the text on this page is set under 12px, which is the share that the text_too_small check measures, so a recipe has to raise the font size to clear it.</p>
+</main>
+</body>
+</html>

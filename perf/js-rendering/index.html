@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+document.title = "Rendered title";
+var meta = document.createElement("meta");
+meta.name = "description";
+meta.content = "A description that only exists after JavaScript runs.";
+document.head.appendChild(meta);
+</script>
+</head>
+<body>
+<nav data-beta-nav>
+<a href="/perf/">Performance hub</a>
+<a href="/perf/js-rendering/">JS rendering</a>
+<a href="/perf/mobile/">Mobile</a>
+<a href="/perf/vitals/">Vitals</a>
+</nav>
+<main id="app"></main>
+<script>
+document.getElementById("app").innerHTML =
+  "<h1>Rendered only content</h1>" +
+  "<p>This paragraph is inserted by JavaScript. A crawler that does not run scripts never sees it. " +
+  "The raw HTML of this page holds only the navigation, so the words below the heading exist only once " +
+  "a browser has run the script, which is the gap between the raw and the rendered page that a " +
+  "server-side prerender closes.</p>";
+</script>
+</body>
+</html>
