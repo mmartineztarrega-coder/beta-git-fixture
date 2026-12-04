@@ -3,4 +3,7 @@
   <url>
     <loc>https://beta-git-fixture.pages.dev/index.html</loc>
   </url>
+  <url>
+    <loc>https://beta-git-fixture.pages.dev/noindex.html</loc>
+  </url>
 </urlset>
