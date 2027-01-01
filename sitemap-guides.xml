@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://beta-git-fixture.pages.dev/guides/</loc></url>
-  <url><loc>https://beta-git-fixture.pages.dev/guides/new-topic/</loc></url>
+  <url><loc>https://beta-git-fixture.pages.dev/guides/old-topic/</loc></url>
   <url><loc>https://beta-git-fixture.pages.dev/guides/sibling/</loc></url>
   <url><loc>https://beta-git-fixture.pages.dev/guides/orphan/</loc></url>
   <url><loc>https://beta-git-fixture.pages.dev/guides/deep/a/</loc></url>
