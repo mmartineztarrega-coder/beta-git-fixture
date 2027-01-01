@@ -1,4 +1,5 @@
 # fixture
-/guides/older-topic/ /guides/old-topic/ 301
+/guides/older-topic/ /guides/new-topic/ 301
 /guides/legacy-a/ /guides/legacy-b/ 301
 /guides/legacy-b/ /guides/sibling/ 301
+/guides/old-topic/ /guides/new-topic/ 301
